@@ -7700,6 +7700,17 @@
     "ContestID_zh": "第 329 场周赛"
   },
   {
+    "Rating": 2019.7704290458,
+    "ID": 4128,
+    "Title": "Weighted Range Sum Queries",
+    "TitleZH": "查询子数组加权和",
+    "TitleSlug": "weighted-range-sum-queries",
+    "ContestSlug": "weekly-contest-530",
+    "ProblemIndex": "Q4",
+    "ContestID_en": "Weekly Contest 530",
+    "ContestID_zh": "第 530 场周赛"
+  },
+  {
     "Rating": 2019.5399647546,
     "ID": 909,
     "Title": "Snakes and Ladders",
@@ -10646,6 +10657,17 @@
     "ProblemIndex": "Q3",
     "ContestID_en": "Weekly Contest 476",
     "ContestID_zh": "第 476 场周赛"
+  },
+  {
+    "Rating": 1848.1216596183,
+    "ID": 4127,
+    "Title": "Maximum Billboard Revenue",
+    "TitleZH": "最大广告牌收益",
+    "TitleSlug": "maximum-billboard-revenue",
+    "ContestSlug": "weekly-contest-530",
+    "ProblemIndex": "Q3",
+    "ContestID_en": "Weekly Contest 530",
+    "ContestID_zh": "第 530 场周赛"
   },
   {
     "Rating": 1848.0912848518,
@@ -21769,6 +21791,17 @@
     "ContestID_zh": "第 21 场双周赛"
   },
   {
+    "Rating": 1368.9073616961,
+    "ID": 4126,
+    "Title": "Count Valid K-Distance Strings",
+    "TitleZH": "统计有效的 K 距离字符串数目",
+    "TitleSlug": "count-valid-k-distance-strings",
+    "ContestSlug": "weekly-contest-530",
+    "ProblemIndex": "Q2",
+    "ContestID_en": "Weekly Contest 530",
+    "ContestID_zh": "第 530 场周赛"
+  },
+  {
     "Rating": 1368.6653311461,
     "ID": 3095,
     "Title": "Shortest Subarray With OR at Least K I",
@@ -24891,6 +24924,17 @@
     "ProblemIndex": "Q1",
     "ContestID_en": "Weekly Contest 330",
     "ContestID_zh": "第 330 场周赛"
+  },
+  {
+    "Rating": 1265.6208824492,
+    "ID": 4125,
+    "Title": "Find the Mirror Exception",
+    "TitleZH": "找出镜像例外",
+    "TitleSlug": "find-the-mirror-exception",
+    "ContestSlug": "weekly-contest-530",
+    "ProblemIndex": "Q1",
+    "ContestID_en": "Weekly Contest 530",
+    "ContestID_zh": "第 530 场周赛"
   },
   {
     "Rating": 1264.4836883082,
