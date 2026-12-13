@@ -5940,6 +5940,17 @@
     "ContestID_zh": "第 208 场周赛"
   },
   {
+    "Rating": 2118.4323403031,
+    "ID": 4133,
+    "Title": "Longest Mirror Subsequence",
+    "TitleZH": "最长镜像子序列",
+    "TitleSlug": "longest-mirror-subsequence",
+    "ContestSlug": "biweekly-contest-197",
+    "ProblemIndex": "Q4",
+    "ContestID_en": "Biweekly Contest 197",
+    "ContestID_zh": "第 197 场双周赛"
+  },
+  {
     "Rating": 2118.3732356694,
     "ID": 3093,
     "Title": "Longest Common Suffix Queries",
@@ -6103,6 +6114,17 @@
     "ProblemIndex": "Q4",
     "ContestID_en": "Weekly Contest 523",
     "ContestID_zh": "第 523 场周赛"
+  },
+  {
+    "Rating": 2103.3710518332,
+    "ID": 4137,
+    "Title": "Sort Array Using Prefix Reversals II",
+    "TitleZH": "通过反转前缀对数组排序 II",
+    "TitleSlug": "sort-array-using-prefix-reversals-ii",
+    "ContestSlug": "weekly-contest-531",
+    "ProblemIndex": "Q4",
+    "ContestID_en": "Weekly Contest 531",
+    "ContestID_zh": "第 531 场周赛"
   },
   {
     "Rating": 2102.9932435222,
@@ -10230,6 +10252,17 @@
     "ContestID_zh": "第 36 场双周赛"
   },
   {
+    "Rating": 1866.3753695355,
+    "ID": 4132,
+    "Title": "Valid Prefix Sum Rearrangement",
+    "TitleZH": "重新排列有效前缀和",
+    "TitleSlug": "valid-prefix-sum-rearrangement",
+    "ContestSlug": "biweekly-contest-197",
+    "ProblemIndex": "Q3",
+    "ContestID_en": "Biweekly Contest 197",
+    "ContestID_zh": "第 197 场双周赛"
+  },
+  {
     "Rating": 1866.3014601125,
     "ID": 1340,
     "Title": "Jump Game V",
@@ -12406,6 +12439,17 @@
     "ProblemIndex": "Q3",
     "ContestID_en": "Biweekly Contest 184",
     "ContestID_zh": "第 184 场双周赛"
+  },
+  {
+    "Rating": 1762.3428121096,
+    "ID": 4136,
+    "Title": "Minimum Operations to Make Array Palindromic",
+    "TitleZH": "使数组变为回文数组的最少操作次数",
+    "TitleSlug": "minimum-operations-to-make-array-palindromic",
+    "ContestSlug": "weekly-contest-531",
+    "ProblemIndex": "Q3",
+    "ContestID_en": "Weekly Contest 531",
+    "ContestID_zh": "第 531 场周赛"
   },
   {
     "Rating": 1762.3115124143,
@@ -15543,6 +15587,17 @@
     "ContestID_zh": "第 96 场双周赛"
   },
   {
+    "Rating": 1619.3478745981,
+    "ID": 4135,
+    "Title": "Minimum Steps to Target Cell",
+    "TitleZH": "到达目标单元格的最少步数",
+    "TitleSlug": "minimum-steps-to-target-cell",
+    "ContestSlug": "weekly-contest-531",
+    "ProblemIndex": "Q2",
+    "ContestID_en": "Weekly Contest 531",
+    "ContestID_zh": "第 531 场周赛"
+  },
+  {
     "Rating": 1618.9800584534,
     "ID": 3840,
     "Title": "House Robber V",
@@ -18590,6 +18645,17 @@
     "ContestID_zh": "第 400 场周赛"
   },
   {
+    "Rating": 1483.4297937978,
+    "ID": 4131,
+    "Title": "Decrypt the Message",
+    "TitleZH": "解密消息",
+    "TitleSlug": "decrypt-the-message",
+    "ContestSlug": "biweekly-contest-197",
+    "ProblemIndex": "Q2",
+    "ContestID_en": "Biweekly Contest 197",
+    "ContestID_zh": "第 197 场双周赛"
+  },
+  {
     "Rating": 1483.3412665048,
     "ID": 4057,
     "Title": "Number of Intersecting Interval Pairs II",
@@ -20458,6 +20524,17 @@
     "ProblemIndex": "Q2",
     "ContestID_en": "Weekly Contest 147",
     "ContestID_zh": "第 147 场周赛"
+  },
+  {
+    "Rating": 1409.2893541683,
+    "ID": 4130,
+    "Title": "Time Needed to Receive Candy",
+    "TitleZH": "获得糖果需要的时间",
+    "TitleSlug": "time-needed-to-receive-candy",
+    "ContestSlug": "biweekly-contest-197",
+    "ProblemIndex": "Q1",
+    "ContestID_en": "Biweekly Contest 197",
+    "ContestID_zh": "第 197 场双周赛"
   },
   {
     "Rating": 1409.2288385791,
@@ -23868,6 +23945,17 @@
     "ProblemIndex": "Q1",
     "ContestID_en": "Weekly Contest 103",
     "ContestID_zh": "第 103 场周赛"
+  },
+  {
+    "Rating": 1298.4893627627,
+    "ID": 4134,
+    "Title": "K-Step Array Simulation",
+    "TitleZH": "K 步数组模拟",
+    "TitleSlug": "k-step-array-simulation",
+    "ContestSlug": "weekly-contest-531",
+    "ProblemIndex": "Q1",
+    "ContestID_en": "Weekly Contest 531",
+    "ContestID_zh": "第 531 场周赛"
   },
   {
     "Rating": 1297.5338328524,
